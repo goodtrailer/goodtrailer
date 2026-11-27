@@ -98,6 +98,10 @@ img.figure {
     color: $lm-brand-color-dark;
 }
 
+.project, .project-align-start, .project-vertical {
+    scroll-margin-top: 110px;
+}
+
 .project, .project-align-start {
     display: flex;
     align-items: center;
