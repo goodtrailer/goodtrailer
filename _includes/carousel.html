@@ -39,7 +39,7 @@
                         <img class="carousel__image" src="{{ item.path }}" loading="lazy"/>
                         <img class="carousel__filler" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="/>
                     {%- else -%}
-                        <video class="carousel__video" controls autoplay loop>
+                        <video class="carousel__video" controls autoplay loop playsinline muted>
                             <source src="{{ item.path }}" type="video/mp4" />
                         </video>
                     {%-endif %}

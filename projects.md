@@ -38,9 +38,38 @@ carousels:
       height: 960.0
     - width: 1040.0
       height: 780.0
+  - images:
+    - path: /assets/projects/robotics-0.mp4
+      video: true
+    - path: /assets/projects/robotics-1.mp4
+      video: true
+    - path: /assets/projects/robotics-2.png
+    - path: /assets/projects/robotics-3.png
+    dimensions:
+    - width: 1920.0
+      height: 1080.0
+    - width: 1920.0
+      height: 1080.0
+    - width: 2008.0
+      height: 705.0
+    - width: 2008.0
+      height: 705.0
 ---
 
 {::options parse_block_html="true" /}
+
+## 2026
+
+{:.project-vertical}
+<div id="robotics">
+{% include carousel.html max-height="300" number="4" %}
+<div>
+### 4wd mobile robot; visual slam
+Real-time autonomous navigation stack with ROS2 nodes for estimation, planning, and controls. Uses an AprilTag-based localization algorithm to compute pose estimates using OpenCV-calibrated camera. Implemented an EKF-SLAM system in a 100 ft² area to estimate pose and landmark map from an unknown initial state. Landmark map quality validated across square and 8-point octagon trajectories over multiple loops. Project for CSE 276A: Introduction to Robotics at UC San Diego.
+<br><br>
+source unavailable (schoolwork)
+</div>
+</div>
 
 ## 2025
 
